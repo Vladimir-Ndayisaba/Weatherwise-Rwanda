@@ -183,7 +183,7 @@ https://github.com/Vladimir-Ndayisaba/Weatherwise-Rwanda
 
 ## 15. Demo Video
 
-Demo-vid-space
+https://www.loom.com/share/f92721eb7f6e4bfa8a37f6c4f48f04e2
 
 ## 16. Credits
 
