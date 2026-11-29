@@ -73,7 +73,7 @@ weatherwise-rwanda/
 
 1. Clone the repository:
 
-   git clone YOUR_GITHUB_REPOSITORY_URL
+   git clone https://github.com/Vladimir-Ndayisaba/Weatherwise-Rwanda
 
 2. Enter the project folder:
 
@@ -179,7 +179,7 @@ http://3.8.144.116
 
 ## 14. GitHub Repository
 
-YOUR_GITHUB_REPOSITORY_URL
+https://github.com/Vladimir-Ndayisaba/Weatherwise-Rwanda
 
 ## 15. Demo Video
 
