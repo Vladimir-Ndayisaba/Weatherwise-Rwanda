@@ -194,4 +194,4 @@ Weather API documentation:
 https://open-meteo.com/en/docs
 
 Weather data licence:
-https://creativecommons.org/licenses/by/4.0/�
+https://creativecommons.org/licenses/by/4.0/
