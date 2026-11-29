@@ -1,1 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
+    <title>WeatherWise Rwanda</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h2>WeatherWise</h2>
+        <p>Check the weather. Plan your day.</p>
+    </header>
+
+    <main>
+
+        <section class="search">
+            <h1>Weather Dashboard</h1>
+            <p>Find weather information for any city.</p>
+
+            <form id="search-form">
+                <input
+                    type="text"
+                    id="city-input"
+                    placeholder="Enter city name..."
+                    required
+                >
+
+                <button type="submit" id="search-button">
+                    Search
+                </button>
+            </form>
+
+            <p id="message" role="status" aria-live="polite"></p>
+        </section>
+
+        <section id="weather" hidden>
+
+      
+      <div class="current">
+                <div>
+                    <h2 id="city">Kigali</h2>
+                    <p id="description">Weather condition</p>
+                </div>
+
+                <div class="temperature">
+                    <span id="icon">☀️</span>
+                    <span id="temp">--</span>
+                    <span id="unit">°C</span>
+                </div>
+            </div>
+
+            <div class="details">
+                <div>
+                    <p>Feels Like</p>
+                    <h3 id="feels">--</h3>
+                </div>
+
+                <div>
+                    <p>Humidity</p>
+                    <h3 id="humidity">--%</h3>
+                </div>
+
+                <div>
+                    <p>Wind Speed</p>
+                    <h3 id="wind">-- km/h</h3>
+                </div>
+            </div>
+
+            <div class="controls">
+
+                <button id="unit-button" type="button">
+                    Switch to °F
+                </button>
+
+                <select id="filter">
+                    <option value="all">All days</option>
+                    <option value="rain">Rainy days</option>
+                    <option value="clear">Clear days</option>
+                    <option value="cloudy">Cloudy days</option>
+                </select>
+
+                <select id="sort">
+                    <option value="date">Sort by date</option>
+                    <option value="high">Highest temperature</option>
+                    <option value="low">Lowest temperature</option>
+                </select>
+
+            </div>
+
+            <h2 class="forecast-title">7-Day Forecast</h2>
+
+            <div id="forecast" class="forecast"></div>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Weather data provided by Open-Meteo.</p>
+        <a href="https://open-meteo.com/" target="_blank"
+           rel="noopener noreferrer">Visit Open-Meteo</a>
+    </footer>
+
+    <script src="app.js"></script>
+
+</body>
+</html>
