@@ -1,4 +1,4 @@
-# eatherWise Rwanda �️
+# WeatherWise Rwanda 
 
 ## 1. Project Overview
 
